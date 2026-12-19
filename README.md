@@ -1,4 +1,4 @@
-# Ziman Project Circle (ZPC) Marketing Material Tracker 
+# Marketing Material Tracker 
 
 A Python-based inventory tracker for Ziman Project Circle (ZPC), a volunteer-run organisation without a physical office. Marketing materials and promotional items are stored by volunteers across Berlin, Hamburg, Munich and Cologne, and frequently change hands between events. The tracker provides a single source of truth for ZPC's materials: current stock per city and in total, which volunteer holds each item, and a complete history of handovers.
 
